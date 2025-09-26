@@ -26,7 +26,6 @@ function App() {
     </>
   )
 } 
-
 function Accordion({data}){
   return <div className='accordioan'>
     {data.map((el,i)=>(

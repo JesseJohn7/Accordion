@@ -1,0 +1,84 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem;
+}
+
+/* Accordion Container */
+.accordioan {
+  background: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Accordion Item */
+.item {
+  display: grid;
+  grid-template-columns: 50px 1fr 30px;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.item:hover {
+  background: #f9fafb;
+}
+
+/* Number */
+.number {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #2563eb;
+}
+
+/* Title */
+.text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+/* Icon */
+.icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #9ca3af;
+  text-align: right;
+}
+
+/* Content Box */
+.content-box {
+  grid-column: 2 / span 2;
+  padding: 0.8rem 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.5;
+  display: none; /* hidden by default */
+}
+
+/* Active state - you’ll toggle this with JS later */
+.item.active .content-box {
+  display: block;
+}
+
+.item.active .icon {
+  color: #2563eb;
+  transform: rotate(180deg);
+}
